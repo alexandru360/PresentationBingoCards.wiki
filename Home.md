@@ -10,7 +10,7 @@ The project want to list Bingo Cards for meetings. See follow links for more det
 
 # Run on your PC
 
-## [Installation](Installation)
+1. ## [Installation](Installation)
 
-## [Docker](Docker)
+1. ## [Docker](Docker)
 
