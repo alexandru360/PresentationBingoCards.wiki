@@ -14,3 +14,5 @@ The project want to list Bingo Cards for meetings. See follow links for more det
 
 1. ## [Docker](Docker)
 
+# [CI/CD](CICD)
+
