@@ -4,4 +4,4 @@ Welcome to the PresentationBingoCards !
 
 # [Demos](https://alexandru360.github.io/PresentationBingoCards/)
 
-# Installation
+# [Installation](Installation)
