@@ -10,6 +10,8 @@ For running the project in a console way, goto dockerize folder and run
 ( for Linux, please go to dockerize folder and 
 
 > chmod +777 ./bingo_cli.bat
+
+
 > ./bingo_cli.bat
 
 )
@@ -20,6 +22,8 @@ For running the project in a Web way ( both webapi and web), run
 ( for Linux, please go to dockerize folder and 
 
 > chmod +777 ./build_RunWebApiWeb.bat
+
+
 > ./build_RunWebApiWeb.bat
 
 )
