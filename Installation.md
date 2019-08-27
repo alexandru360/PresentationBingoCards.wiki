@@ -3,11 +3,11 @@ Fork the project from GitHub ( or download a zip )
 Install npm and yarn 
 
 Run 
-yarn 
+> yarn  
 in the root 
 
 Run 
-yarn build
+> yarn build
 in the root
 
 Then run 
