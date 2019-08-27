@@ -15,6 +15,8 @@ For running the project in a console way, goto dockerize folder and run
 > ./bingo_cli.bat
 
 )
+
+
 For running the project in a Web way ( both webapi and web), run 
 
 > build_RunWebApiWeb.bat
