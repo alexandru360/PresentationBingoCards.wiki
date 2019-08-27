@@ -4,14 +4,20 @@ Install npm and yarn
 
 Run 
 > yarn  
+
+
 in the root 
 
 Run 
 > yarn build
+
+
 in the root
 
 Then run 
 
-yarn api
+> yarn api
+
+
 
 If something wrong, please contact ignatandrei@yahoo.com
