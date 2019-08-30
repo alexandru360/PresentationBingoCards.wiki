@@ -13,7 +13,7 @@ Web Api is deployed to Heroku automatically ( http://bingo-meeting-api.herokuapp
 
 ## WebSite
 
-The Web Site is deployed on GitHub , from the /docs folder. To deploy, have Docker installed on PC, run build_docs.bat and commit changes on GitHub.
+The Web Site is deployed on GitHub , from the /docs folder. To deploy, have Docker installed on PC, run /Dockerize/build_docs.bat and commit changes on GitHub.
 
 
 ## Console
