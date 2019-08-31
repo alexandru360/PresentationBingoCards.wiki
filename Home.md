@@ -16,5 +16,6 @@ The project want to list Bingo Cards for meetings. See follow links for more det
 
 # [CI/CD](CICD)
 
-# [Structure of the Project](Structure of the Project)
+# [Structure of the Project](StructureOfTheProject)
+
 
