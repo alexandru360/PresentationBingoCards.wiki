@@ -1,4 +1,4 @@
-The project is a monorepositoey project, with yarn workspaces
+The project is a monorepository project, with yarn workspaces
 
 # bingo-cards-api
 
